@@ -27,11 +27,7 @@ PILLOW_HEIF_FUNCS = {
     "بيلو_هايف_ميسك_كتكس_ينكود_أضف_يماج": "pillow_heif.misc.CtxEncode.add_image",
     "بيلو_هايف_ميسك_كتكس_ينكود_أضف_يماج_يكبكر": "pillow_heif.misc.CtxEncode.add_image_ycbcr",
     "بيلو_هايف_ميسك_كتكس_ينكود_ساف": "pillow_heif.misc.CtxEncode.save",
-    "بيلو_هايف_ميسك_ملف_ساورك": "pillow_heif.misc.FileSource",
-    "بيلو_هايف_ميسك_ملف_ساورك_اقرأ_رأس": "pillow_heif.misc.FileSource.read_head",
-    "بيلو_هايف_ميسك_ملف_ساورك_اقرأ_عند": "pillow_heif.misc.FileSource.read_at",
     "بيلو_هايف_ميسك_ميم_C_يماج": "pillow_heif.misc.MimCImage",
-    "بيلو_هايف_ميسك_ميم_C_يماج_اقرأ_ملف": "pillow_heif.misc.MimCImage.read_file",
     "بيلو_هايف_ميسك_ميم_C_يماج_جلب_ثومبنيل": "pillow_heif.misc.MimCImage.get_thumbnail",
     "بيلو_هايف_هيف_أساس_يماج": "pillow_heif.heif.BaseImage",
     "بيلو_هايف_هيف_أساس_يماج_إلى_بيلو": "pillow_heif.heif.BaseImage.to_pillow",
@@ -150,7 +146,6 @@ PILLOW_HEIF_CONSTS = {
     "بيلو_هايف_كونستانتس_هيف_ماتريكس_كويفيسينتس_تشروماتيسيتي_ديريفيد_كونستانت_لومينانك": "pillow_heif.constants.HeifMatrixCoefficients.CHROMATICITY_DERIVED_CONSTANT_LUMINANCE",
     "بيلو_هايف_كونستانتس_هيف_ماتريكس_كويفيسينتس_ونسبيسيفيد": "pillow_heif.constants.HeifMatrixCoefficients.UNSPECIFIED",
     "بيلو_هايف_ميسك_MAX_ITEMS_ERROR": "pillow_heif.misc.MAX_ITEMS_ERROR",
-    "بيلو_هايف_ميسك_ملف_ساورك_HEAD_SIZE": "pillow_heif.misc.FileSource.HEAD_SIZE",
     "بيلو_هايف_هيف_SEEK_SET": "pillow_heif.heif.SEEK_SET",
 }
 
