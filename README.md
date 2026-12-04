@@ -24,7 +24,7 @@ pip install pillow-heif
 
 ## الكلمات اللي بتضيفها
 
-**140 عنصراً عربياً** (الدوال: 49، الثوابت: 91).
+**135 عنصراً عربياً** (الدوال: 45، الثوابت: 90).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -46,11 +46,7 @@ pip install pillow-heif
 | `بيلو_هايف_ميسك_كتكس_ينكود_أضف_يماج` | `pillow_heif.misc.CtxEncode.add_image` | دالة |
 | `بيلو_هايف_ميسك_كتكس_ينكود_أضف_يماج_يكبكر` | `pillow_heif.misc.CtxEncode.add_image_ycbcr` | دالة |
 | `بيلو_هايف_ميسك_كتكس_ينكود_ساف` | `pillow_heif.misc.CtxEncode.save` | دالة |
-| `بيلو_هايف_ميسك_ملف_ساورك` | `pillow_heif.misc.FileSource` | دالة |
-| `بيلو_هايف_ميسك_ملف_ساورك_اقرأ_رأس` | `pillow_heif.misc.FileSource.read_head` | دالة |
-| `بيلو_هايف_ميسك_ملف_ساورك_اقرأ_عند` | `pillow_heif.misc.FileSource.read_at` | دالة |
 | `بيلو_هايف_ميسك_ميم_C_يماج` | `pillow_heif.misc.MimCImage` | دالة |
-| `بيلو_هايف_ميسك_ميم_C_يماج_اقرأ_ملف` | `pillow_heif.misc.MimCImage.read_file` | دالة |
 | `بيلو_هايف_ميسك_ميم_C_يماج_جلب_ثومبنيل` | `pillow_heif.misc.MimCImage.get_thumbnail` | دالة |
 | `بيلو_هايف_هيف_أساس_يماج` | `pillow_heif.heif.BaseImage` | دالة |
 | `بيلو_هايف_هيف_أساس_يماج_إلى_بيلو` | `pillow_heif.heif.BaseImage.to_pillow` | دالة |
@@ -166,5 +162,4 @@ pip install pillow-heif
 | `بيلو_هايف_كونستانتس_هيف_ماتريكس_كويفيسينتس_تشروماتيسيتي_ديريفيد_كونستانت_لومينانك` | `pillow_heif.constants.HeifMatrixCoefficients.CHROMATICITY_DERIVED_CONSTANT_LUMINANCE` | ثابت |
 | `بيلو_هايف_كونستانتس_هيف_ماتريكس_كويفيسينتس_ونسبيسيفيد` | `pillow_heif.constants.HeifMatrixCoefficients.UNSPECIFIED` | ثابت |
 | `بيلو_هايف_ميسك_MAX_ITEMS_ERROR` | `pillow_heif.misc.MAX_ITEMS_ERROR` | ثابت |
-| `بيلو_هايف_ميسك_ملف_ساورك_HEAD_SIZE` | `pillow_heif.misc.FileSource.HEAD_SIZE` | ثابت |
 | `بيلو_هايف_هيف_SEEK_SET` | `pillow_heif.heif.SEEK_SET` | ثابت |
